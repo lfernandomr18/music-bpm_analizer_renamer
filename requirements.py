@@ -1,0 +1,1 @@
+# Dependencias (si usas librerías externas)
